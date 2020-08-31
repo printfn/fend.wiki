@@ -75,6 +75,18 @@ Fend supports the standard operators `+`, `-`, `*`, `/` and `^`, with the usual 
 approx. 6.2831853071
 ```
 
+These are all the supported operators:
+
+| Operators | Precedence | Associativity |
+| --- | --- | --- |
+| Literals, Identifiers, Parentheses | highest | N/A |
+| `^`, `**` | | right |
+| `*`, `/`, function application (e.g. `sin 2`) | | left |
+| compound fractions (e.g. `1 2/3`), implicit sums (e.g. `5 feet 10 inches`) | | N/A |
+| `+`, `-` | | left |
+| `to`, `->` | lowest | left |
+
+
 ## Units
 
 Fend supports a number of units, such as `kg`, `lb`, `N`, `light year`, etc. You can interchangeably use `to` and `->` to convert between units.

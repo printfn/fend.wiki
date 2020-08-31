@@ -115,6 +115,8 @@ approx. 1.4142135619
 
 The following constants are available:
 * `pi`: approx. 3.1415926535
+* `e`: approx. 2.7182818284
+* `c`: 299792458 m/s (speed of light)
 
 ## Scripting
 

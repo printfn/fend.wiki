@@ -4,7 +4,7 @@ This page describes the syntax and features of `fend`.
 
 If you haven't already, install `fend` by running `cargo install fend` in your terminal. Then launch the interactive REPL by typing `fend`:
 
-```bash
+```
 $ cargo install fend
 ...
 $ fend
@@ -62,7 +62,7 @@ You can also use `e` to for exponential notation, like so:
 
 ## Arithmetic
 
-Fend supports the standard operators `+`, `-`, `*`, `/` and `^`, with the usual order of operations:
+Fend supports the standard operators `+`, `-`, `*`, `/`, `^` and `!`, with the usual order of operations:
 
 ```
 > 1 + 3 * 4
@@ -73,6 +73,8 @@ Fend supports the standard operators `+`, `-`, `*`, `/` and `^`, with the usual 
 28
 > 2pi
 approx. 6.2831853071
+> 5!
+120
 ```
 
 These are all the supported operators:
@@ -80,6 +82,7 @@ These are all the supported operators:
 | Operators | Precedence | Associativity |
 | --- | --- | --- |
 | Literals, Identifiers, Parentheses | highest | N/A |
+| `!` | | left |
 | `^`, `**` | | right |
 | `*`, `/`, function application (e.g. `sin 2`) | | left |
 | compound fractions (e.g. `1 2/3`), implicit sums (e.g. `5 feet 10 inches`) | | N/A |

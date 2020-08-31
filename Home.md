@@ -120,10 +120,10 @@ The following constants are available:
 
 ## Scripting
 
-You can easily use `fend` in scripts by piping in anything you want to compute, or specifying it via a command-line argument:
+You can use `fend` programmatically using pipes or command-line arguments:
 
 ```bash
-$ echo "sin (pi/4)"|fend
+$ echo "sin (pi/4)" | fend
 approx. 0.7071067811
 $ fend "sqrt 2"
 approx. 1.4142135619

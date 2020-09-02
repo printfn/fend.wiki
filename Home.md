@@ -35,7 +35,7 @@ To write numbers in binary, octal or hexadecimal, add a `0b`, `0o` or `0x` prefi
 0b10000001
 ```
 
-You can write in any other base (between 2 and 36) by writing `<base>#<number>`. Here is an example of [senary](https://en.wikipedia.org/wiki/Senary) (base 6):
+You can write in any other base (between 2 and 36 inclusive) by writing `<base>#<number>`. Here is an example of [senary](https://en.wikipedia.org/wiki/Senary) (base 6):
 
 ```
 > 0 + 6#100
@@ -132,6 +132,15 @@ The following constants are available:
 * `pi`: approx. 3.1415926535
 * `e`: approx. 2.7182818284
 * `c`: 299792458 m/s (speed of light)
+
+## Number formats
+
+Fend supports a few different output formats. It tries to choose an appropriate format automatically based on the given number, but you can change it using `to`. These are the currently supported formats:
+
+* `auto`: This is the default format, which changes between printing as a decimal and a fraction depending on whether the number would have recurring digits. For example, `1/4` is printed as `0.25`, while `1/3` remains as a fraction. Approximate values like π are printed to 10 decimal places in this format.
+* `float`: In this format, the value is always printed as a "decimal" (albeit not necessarily in base 10), with arbitrary precision. [Recurring digits](https://en.wikipedia.org/wiki/Repeating_decimal) are represented using parentheses. For example, `1/3` is shown as `0.(3)` to indicate the repeating `3`s.
+* `fraction`: In this format, any non-integer value is printed as its simplest fraction (i.e. the fraction with the lowest possible denominator). For example, `0.25` becomes `1/4`.
+* `<n> dp`: This format shows the number as a decimal, with up to the given number of digits after the decimal point. Recurring digits will also be shown normally. For example, `1/3 to 5 dp` becomes `0.33333`.
 
 ## Scripting
 

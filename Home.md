@@ -1,8 +1,8 @@
 # Welcome to the Fend Manual!
 
-This page describes the syntax and features of `fend`.
+If you haven't already, install `fend` by running `cargo install fend` in your terminal. Alternatively you can download the latest stable binaries [here](https://github.com/printfn/fend-rs/releases).
 
-If you haven't already, install `fend` by running `cargo install fend` in your terminal. Then launch the interactive REPL by typing `fend`:
+Then launch an interactive REPL by typing `fend`:
 
 ```
 $ cargo install fend
@@ -12,6 +12,13 @@ $ fend
 2
 >
 ```
+
+# Table of Contents  
+1. [Numbers](#numbers)
+2. [Arithmetic](#arithmetic)
+3. [Units](#units)
+4. [Functions and constants](#functions-and-constants)
+5. [Scripting](#scripting)
 
 ## Numbers
 

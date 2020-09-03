@@ -1,6 +1,6 @@
 # Welcome to the Fend Manual!
 
-If you haven't already, install `fend` by running `cargo install fend` in your terminal. Alternatively you can download the latest stable binaries [here](https://github.com/printfn/fend-rs/releases).
+If you haven't already, install `fend` by running `cargo install fend` in your terminal. Alternatively you can download the latest stable binaries [here](https://github.com/printfn/fend-rs/releases/latest).
 
 Then launch an interactive REPL by typing `fend`:
 

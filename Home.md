@@ -45,8 +45,10 @@ To write numbers in binary, octal or hexadecimal, add a `0b`, `0o` or `0x` prefi
 You can write in any other base (between 2 and 36 inclusive) by writing `<base>#<number>`. Here is an example of [senary](https://en.wikipedia.org/wiki/Senary) (base 6):
 
 ```
-> 0 + 6#100
+> 6#100 to decimal
 36
+> 36 to base 6
+100
 ```
 
 You can also use `e` to for exponential notation, like so:
@@ -94,12 +96,12 @@ These are all the supported operators:
 | `*`, `/`, function application (e.g. `sin 2`) | | left |
 | compound fractions (e.g. `1 2/3`), implicit sums (e.g. `5 feet 10 inches`) | | N/A |
 | `+`, `-` | | left |
-| `to`, `->` | lowest | left |
+| `to`, `as`, `->` | lowest | left |
 
 
 ## Units
 
-Fend supports a number of units, such as `kg`, `lb`, `N`, `light year`, etc. You can interchangeably use `to` and `->` to convert between units.
+Fend supports a number of units, such as `kg`, `lb`, `N`, `light year`, etc. You can interchangeably use `to`, `as` and `->` to convert between units.
 
 ```
 > 5'10" to cm

@@ -22,14 +22,14 @@ $ fend
 
 ## Numbers
 
-You can write numbers as integers or with a decimal point. Feel free to use `_` as a digit separator:
+You can write numbers as integers or with a decimal point. Feel free to use `,` or `_` as a digit separator:
 
 ```
 > 1234
 1234
 > 2.54
 2.54
-> 1_000_000
+> 1,000,000
 1000000
 ```
 
@@ -42,7 +42,7 @@ To write numbers in binary, octal or hexadecimal, add a `0b`, `0o` or `0x` prefi
 0b10000001
 ```
 
-You can write in any other base (between 2 and 36 inclusive) by writing `<base>#<number>`. Here is an example of [senary](https://en.wikipedia.org/wiki/Senary) (base 6):
+You can write in any other base (between 2 and 36 inclusive) by writing `<base>#<number>`. Here is an example of [senary (base 6)](https://en.wikipedia.org/wiki/Senary):
 
 ```
 > 6#100 to decimal
@@ -58,6 +58,8 @@ You can also use `e` to for exponential notation, like so:
 10000000000
 > 3e8
 300000000
+> 1.5e-6
+0.0000015
 ```
 
 `i` can be used for complex numbers:
@@ -93,7 +95,7 @@ These are all the supported operators:
 | Literals, Identifiers, Parentheses | highest | N/A |
 | `!` | | left |
 | `^`, `**` | | right |
-| `*`, `/`, function application (e.g. `sin 2`) | | left |
+| `*`, `/`, `per`, function application (e.g. `sin 2`) | | left |
 | compound fractions (e.g. `1 2/3`), implicit sums (e.g. `5 feet 10 inches`) | | N/A |
 | `+`, `-` | | left |
 | `to`, `as`, `->` | lowest | left |
@@ -101,7 +103,7 @@ These are all the supported operators:
 
 ## Units
 
-Fend supports a number of units, such as `kg`, `lb`, `N`, `light year`, etc. You can interchangeably use `to`, `as` and `->` to convert between units.
+Fend supports many units, such as `kg`, `lb`, `N`, `lightyear`, etc. You can interchangeably use `to`, `as` and `->` to convert between units.
 
 ```
 > 5'10" to cm
@@ -109,7 +111,7 @@ Fend supports a number of units, such as `kg`, `lb`, `N`, `light year`, etc. You
 > 1 mile to km
 1.609344 km
 > 1 GiB -> bytes
-1073741824 byte
+1073741824 bytes
 > 1m -> kg
 Error: Units are incompatible
 ```
@@ -127,8 +129,8 @@ Fend has a number of predefined functions:
 Here are some examples of these functions:
 
 ```
-> sin (pi/2)
-approx. 1
+> sin(1°)
+approx. 0.0174524064
 > asin 1
 approx. 1.5707963266
 > exp 2
@@ -137,10 +139,14 @@ approx. 7.3890560987
 approx. 1.4142135619
 ```
 
-The following constants are available:
+Many constants are available, including:
 * `pi`: approx. 3.1415926535
 * `e`: approx. 2.7182818284
 * `c`: 299792458 m/s (speed of light)
+* `h`: 6.62607015e-34 J s (Planck constant)
+* `boltzmann`: 1.380649e-23 J / K (Boltzmann constant)
+* `avogadro`: 6.02214076e23 / mol (Avogadro constant)
+* `electroncharge`, `electronmass`, `protonmass`, etc.
 
 ## Number formats
 

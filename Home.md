@@ -1,6 +1,6 @@
 # Welcome to the Fend Manual!
 
-If you haven't already, install `fend` by running `cargo install fend` in your terminal. Alternatively you can download the latest stable binaries [here](https://github.com/printfn/fend-rs/releases/latest).
+If you haven't already, install `fend` by running `cargo install fend` in your terminal. Alternatively you can download the latest stable binaries [here](https://github.com/printfn/fend-rs/releases/latest). If you're using Arch Linux, you can also install fend via the AUR.
 
 Then launch an interactive REPL by typing `fend`:
 
@@ -96,9 +96,9 @@ These are all the supported operators:
 | `!` | | left |
 | `^`, `**` | | right |
 | `*`, `/`, `per`, function application (e.g. `sin 2`) | | left |
-| compound fractions (e.g. `1 2/3`), implicit sums (e.g. `5 feet 10 inches`) | | N/A |
-| `+`, `-` | | left |
-| `to`, `as`, `->` | lowest | left |
+| mixed fractions (e.g. `1 2/3`), implicit sums (e.g. `5 feet 10 inches`) | | N/A |
+| `+`, `-`, `to`, `as`, `->` | | left |
+| `\ .`, `:`, `=>` | lowest | left |
 
 
 ## Units

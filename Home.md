@@ -148,6 +148,19 @@ Many constants are available, including:
 * `avogadro`: 6.02214076e23 / mol (Avogadro constant)
 * `electroncharge`, `electronmass`, `protonmass`, etc.
 
+You can define your own lambda functions using either `\ .`, `:` or `=>`:
+
+```
+> \x.x
+\x.x
+> (\x.x) 5
+5
+> (\x.2x) 5
+10
+> (x: x to lb to 2 dp) (60 kg)
+132.27 lbs
+```
+
 ## Number formats
 
 Fend supports a few different output formats. It tries to choose an appropriate format automatically based on the given number, but you can change it using `to`. These are the currently supported formats:

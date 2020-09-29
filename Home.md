@@ -161,6 +161,8 @@ You can define your own lambda functions using either `\ .`, `:` or `=>`:
 132.27 lbs
 ```
 
+Even the [Y Combinator](https://en.wikipedia.org/wiki/Fixed-point_combinator#Fixed-point_combinators_in_lambda_calculus) can be defined as `\f.(\x.f (x x)) \x.f(x x)`.
+
 ## Number formats
 
 Fend supports a few different output formats. It tries to choose an appropriate format automatically based on the given number, but you can change it using `to`. These are the currently supported formats:

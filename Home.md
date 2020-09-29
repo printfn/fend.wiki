@@ -2,8 +2,6 @@
 
 If you haven't already, install `fend` by running `cargo install fend` in your terminal. Alternatively you can download the latest stable binaries [here](https://github.com/printfn/fend-rs/releases/latest). If you're using Arch Linux, you can also install fend via the [AUR](https://aur.archlinux.org/packages/fend/).
 
-The current latest version is `v0.1.5`. You can check your version by running `fend -v`.
-
 Then launch an interactive REPL by typing `fend`:
 
 ```
@@ -14,6 +12,8 @@ $ fend
 2
 >
 ```
+
+The current latest version of fend is `v0.1.5`. You can check your version by running `fend -v`.
 
 # Table of Contents  
 1. [Numbers](#numbers)

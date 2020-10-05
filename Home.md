@@ -13,7 +13,7 @@ $ fend
 >
 ```
 
-The current latest version of fend is `0.1.5`. You can check your version at any time by running `fend -v`.
+The current latest version of fend is `0.1.6`. You can check your version at any time by running `fend -v`.
 
 # Table of Contents  
 1. [Numbers](#numbers)
@@ -71,6 +71,15 @@ You can also use `e` to for exponential notation, like so:
 -1
 > (2 + 3i) * i
 -3 + 2i
+```
+
+You can specify recurring digits by writing them in parentheses, like so:
+
+```
+> 0.(3)
+1/3
+> 0.0(15) to 10 dp
+0.0151515151
 ```
 
 ## Arithmetic
@@ -172,6 +181,7 @@ Fend supports a few different output formats. It tries to choose an appropriate 
 * `auto`: This is the default format, which changes between printing as a decimal and a fraction depending on whether the number would have recurring digits. For example, `1/4` is printed as `0.25`, while `1/3` remains as a fraction. Approximate values like π are printed to 10 decimal places in this format.
 * `float`: In this format, the value is always printed as a "decimal" (albeit not necessarily in base 10), with arbitrary precision. [Recurring digits](https://en.wikipedia.org/wiki/Repeating_decimal) are represented using parentheses. For example, `1/3` is shown as `0.(3)` to indicate the repeating `3`s.
 * `fraction`: In this format, any non-integer value is printed as its simplest fraction (i.e. the fraction with the lowest possible denominator). For example, `0.25` becomes `1/4`.
+* `mixed_fraction`: Numbers larger than 1 are shown as mixed fractions, so `4/3` is written as `1 1/3`.
 * `<n> dp`: This format shows the number as a decimal, with up to the given number of digits after the decimal point. Recurring digits will also be shown normally. For example, `1/3 to 5 dp` becomes `0.33333`.
 
 ## Scripting

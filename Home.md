@@ -84,7 +84,7 @@ You can specify recurring digits by writing them in parentheses, like so:
 
 ## Arithmetic
 
-Fend supports the standard operators `+`, `-`, `*`, `/`, `^` and `!`, with the usual order of operations:
+fend supports the standard operators `+`, `-`, `*`, `/`, `^` and `!`, with the usual order of operations:
 
 ```
 > 1 + 3 * 4
@@ -114,7 +114,7 @@ These are all the supported operators:
 
 ## Units
 
-Fend supports many units, such as `kg`, `lb`, `N`, `lightyear`, etc. You can interchangeably use `to`, `as` and `->` to convert between units.
+fend supports many units, such as `kg`, `lb`, `N`, `lightyear`, etc. You can interchangeably use `to`, `as` and `->` to convert between units.
 
 ```
 > 5'10" to cm
@@ -129,7 +129,7 @@ Error: Units are incompatible
 
 ## Functions and constants
 
-Fend has a number of predefined functions:
+fend has a number of predefined functions:
 
 * Roots: `sqrt`, `cbrt` for square roots and cube roots
 * Standard trigonometric functions: `sin`, `cos`, `tan`, `asin`, `acos`, `atan`, `sinh`, `cosh`, `tanh`, `asinh`, `acosh`, `atanh`
@@ -176,7 +176,7 @@ Even the [Y Combinator](https://en.wikipedia.org/wiki/Fixed-point_combinator#Fix
 
 ## Number formats
 
-Fend supports a few different output formats. It tries to choose an appropriate format automatically based on the given number, but you can change it using `to`. These are the currently supported formats:
+fend supports a few different output formats. It tries to choose an appropriate format automatically based on the given number, but you can change it using `to`. These are the currently supported formats:
 
 * `auto`: This is the default format, which changes between printing as a decimal and a fraction depending on whether the number would have recurring digits. For example, `1/4` is printed as `0.25`, while `1/3` remains as a fraction. Approximate values like π are printed to 10 decimal places in this format.
 * `float`: In this format, the value is always printed as a "decimal" (albeit not necessarily in base 10), with arbitrary precision. [Recurring digits](https://en.wikipedia.org/wiki/Repeating_decimal) are represented using parentheses. For example, `1/3` is shown as `0.(3)` to indicate the repeating `3`s.

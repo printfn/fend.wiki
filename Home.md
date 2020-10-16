@@ -1,4 +1,4 @@
-# Welcome to the Fend Manual!
+# Welcome to the fend Manual!
 
 If you haven't already, install `fend` by running `cargo install fend` in your terminal. Alternatively you can download the latest stable binaries [here](https://github.com/printfn/fend-rs/releases/latest). If you're using Arch Linux, you can also install fend via the [AUR](https://aur.archlinux.org/packages/fend/).
 

@@ -13,7 +13,7 @@ $ fend
 >
 ```
 
-The current latest version of fend is `0.1.7`. You can check your version at any time by running `fend -v`.
+The current latest version of fend is `0.1.8`. You can check your version at any time by running `fend -v`.
 
 # Table of Contents  
 1. [Numbers](#numbers)
@@ -179,10 +179,12 @@ Even the [Y Combinator](https://en.wikipedia.org/wiki/Fixed-point_combinator#Fix
 
 fend supports a few different output formats. It tries to choose an appropriate format automatically based on the given number, but you can change it using `to`. These are the currently supported formats:
 
-* `auto`: This is the default format, which changes between printing as a decimal and a fraction depending on whether the number would have recurring digits. For example, `1/4` is printed as `0.25`, while `1/3` remains as a fraction. Approximate values like π are printed to 10 decimal places in this format.
+* `auto`: This is the default format, which prints most numbers as decimals. For example, `1/4` is printed as `0.25`, while `1/3` becomes `approx. 0.3333333333`. Approximate values like π or 1/3 are printed to 10 decimal places in this format.
+* `exact`: In this format numbers are printed as exact values whenever possible. `1/3` is shown as a fraction, and multiples of π are also shown directly without being approximated as decimals.
 * `float`: In this format, the value is always printed as a "decimal" (albeit not necessarily in base 10), with arbitrary precision. [Recurring digits](https://en.wikipedia.org/wiki/Repeating_decimal) are represented using parentheses. For example, `1/3` is shown as `0.(3)` to indicate the repeating `3`s.
 * `fraction`: In this format, any non-integer value is printed as its simplest fraction (i.e. the fraction with the lowest possible denominator). For example, `0.25` becomes `1/4`.
 * `mixed_fraction`: Numbers larger than 1 are shown as mixed fractions, so `4/3` is written as `1 1/3`.
+* `<n> sf`: Numbers are shown with the given number of significant figures. For example `pi to 3 sf` becomes `approx. 3.14`.
 * `<n> dp`: This format shows the number as a decimal, with up to the given number of digits after the decimal point. Recurring digits will also be shown normally. For example, `1/3 to 5 dp` becomes `0.33333`.
 
 ## Scripting
@@ -199,6 +201,19 @@ approx. 1.4142135619
 The return code is 0 on success, or 1 if an error occurs during evaluation.
 
 ## Changelog
+
+### v0.1.8 (2020-11-06)
+
+ * Add 'version' command to get the current fend version
+ * Support `-sin pi` and `3 sin pi` without parentheses
+ * Support function inverses: e.g. `sin^-1` becomes `cos`
+ * Add `to sf` to convert numbers to a fixed number of significant figures
+ * Make many calculations involving `sin` and `cos` exact
+ * Add `tau` (`τ`), equal to `2π`
+ * Add Yi- and Zi- binary prefixes
+ * Use decimal approximations instead of fractions by default
+ * `x to exact` will now convert `x` to an exact representation whenever possible, including using multiples of π
+ * Add `cis` as a shorthand for `cos θ + i * (sin θ)`
 
 ### v0.1.7 (2020-10-14)
 

@@ -13,7 +13,7 @@ $ fend
 >
 ```
 
-The current latest version of fend is `0.1.8`. You can check your version at any time by running `fend -v`.
+The current latest version of fend is `0.1.9`. You can check your version at any time by running `fend -v`.
 
 # Table of Contents  
 1. [Numbers](#numbers)
@@ -202,18 +202,22 @@ The return code is 0 on success, or 1 if an error occurs during evaluation.
 
 ## Changelog
 
+### v0.1.9 (2020-11-06)
+
+* Include `LICENSE.md` files as part of the package on [crates.io](https://crates.io)
+
 ### v0.1.8 (2020-11-06)
 
- * Add 'version' command to get the current fend version
- * Support `-sin pi` and `3 sin pi` without parentheses
- * Support function inverses: e.g. `sin^-1` becomes `cos`
- * Add `to sf` to convert numbers to a fixed number of significant figures
- * Make many calculations involving `sin` and `cos` exact
- * Add `tau` (`τ`), equal to `2π`
- * Add Yi- and Zi- binary prefixes
- * Use decimal approximations instead of fractions by default
- * `x to exact` will now convert `x` to an exact representation whenever possible, including using multiples of π
- * Add `cis` as a shorthand for `cos θ + i * (sin θ)`
+* Add 'version' command to get the current fend version
+* Support `-sin pi` and `3 sin pi` without parentheses
+* Support function inverses: e.g. `sin^-1` becomes `cos`
+* Add `to sf` to convert numbers to a fixed number of significant figures
+* Make many calculations involving `sin` and `cos` exact
+* Add `tau` (`τ`), equal to `2π`
+* Add Yi- and Zi- binary prefixes
+* Use decimal approximations instead of fractions by default
+* `x to exact` will now convert `x` to an exact representation whenever possible, including using multiples of π
+* Add `cis` as a shorthand for `cos θ + i * (sin θ)`
 
 ### v0.1.7 (2020-10-14)
 

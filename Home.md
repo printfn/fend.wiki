@@ -13,7 +13,7 @@ $ fend
 >
 ```
 
-The current latest version of fend is `0.1.9`. You can check your version at any time by typing `Version`. If you are using the command-line interface, you can also run `fend -v`.
+The current latest version of fend is `0.1.9`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
 
 # Table of Contents  
 1. [Numbers](#numbers)

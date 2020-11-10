@@ -208,7 +208,7 @@ The return code is 0 on success, or 1 if an error occurs during evaluation.
 
 ### v0.1.8 (2020-11-06)
 
-* Add 'version' command to get the current fend version
+* Add `version` command to get the current fend version
 * Support `-sin pi` and `3 sin pi` without parentheses
 * Support function inverses: e.g. `sin^-1` becomes `cos`
 * Add `to sf` to convert numbers to a fixed number of significant figures
@@ -225,7 +225,6 @@ The return code is 0 on success, or 1 if an error occurs during evaluation.
 * Fix a bug involving sin/cos/tan of negative numbers
 * Make some calculations involving pi exact
 * Fix parsing of recurring decimals in bases other than 10
-* Add a changelog command to the command-line interface
 
 ### v0.1.6 (2020-10-05)
 
@@ -262,7 +261,6 @@ The return code is 0 on success, or 1 if an error occurs during evaluation.
 ### v0.1.1 (2020-09-01)
 
 * Save history continuously instead of only on program exit
-* Support for Rust 1.43.1
 * Fix parsing of `log10()` and `log2()`
 * Add factorial operator (`!`)
 

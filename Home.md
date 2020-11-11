@@ -81,9 +81,13 @@ You can specify recurring digits by writing them in parentheses, like so:
 
 ```
 > 0.(3)
+approx. 0.3333333333
+> 0.(3) to fraction
 1/3
-> 0.0(15) to 10 dp
-0.0151515151
+> 0.0(15) to 10 sf
+approx. 0.01515151515
+> 0.0(15) to fraction
+1/66
 ```
 
 ## Arithmetic

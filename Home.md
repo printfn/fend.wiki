@@ -151,9 +151,9 @@ Here are some examples of these functions:
 > sin(1°)
 approx. 0.0174524064
 > asin 1
-approx. 1.5707963266
+approx. 1.5707963267
 > exp 2
-approx. 7.3890560987
+approx. 7.3890560989
 > abs (1 + i)
 approx. 1.4142135619
 ```
@@ -184,12 +184,12 @@ Even the [Y Combinator](https://en.wikipedia.org/wiki/Fixed-point_combinator#Fix
 
 ## Number formats
 
-fend supports a few different output formats. It tries to choose an appropriate format automatically based on the given number, but you can change it using `to`. These are the currently supported formats:
+fend supports a few different output formats. It tries to choose an appropriate format automatically based on the given number, but you can change it using the `to` operator. These are the currently supported formats:
 
 * `auto`: This is the default format, which prints most numbers as decimals. For example, `1/4` is printed as `0.25`, while `1/3` becomes `approx. 0.3333333333`. Approximate values like π or 1/3 are printed to 10 decimal places in this format.
 * `exact`: In this format numbers are printed as exact values whenever possible. `1/3` is shown as a fraction, and multiples of π are also shown directly without being approximated as decimals.
 * `float`: In this format, the value is always printed as a "decimal" (albeit not necessarily in base 10), with arbitrary precision. [Recurring digits](https://en.wikipedia.org/wiki/Repeating_decimal) are represented using parentheses. For example, `1/3` is shown as `0.(3)` to indicate the repeating `3`s.
-* `fraction`: In this format, any non-integer value is printed as its simplest fraction (i.e. the fraction with the lowest possible denominator). For example, `0.25` becomes `1/4`.
+* `fraction` (or `frac`): In this format, any non-integer value is printed as its simplest fraction (i.e. the fraction with the lowest possible denominator). For example, `0.25` becomes `1/4`.
 * `mixed_fraction`: Numbers larger than 1 are shown as mixed fractions, so `4/3` is written as `1 1/3`.
 * `<n> sf`: Numbers are shown with the given number of significant figures. For example `pi to 3 sf` becomes `approx. 3.14`.
 * `<n> dp`: This format shows the number as a decimal, with up to the given number of digits after the decimal point. Recurring digits will also be shown normally. For example, `1/3 to 5 dp` becomes `0.33333`.

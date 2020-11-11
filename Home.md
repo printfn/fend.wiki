@@ -213,7 +213,7 @@ The return code is 0 on success, or 1 if an error occurs during evaluation.
 
 * Add `version` command to get the current fend version
 * Support `-sin pi` and `3 sin pi` without parentheses
-* Support function inverses: e.g. `sin^-1` becomes `cos`
+* Support function inverses: e.g. `sin^-1` becomes `asin`
 * Add `to sf` to convert numbers to a fixed number of significant figures
 * Make many calculations involving `sin` and `cos` exact
 * Add `tau` (`τ`), equal to `2π`

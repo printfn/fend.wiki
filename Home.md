@@ -16,7 +16,7 @@ $ fend
 >
 ```
 
-The current latest version of fend is `0.1.9`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
+The current latest version of fend is `0.1.10`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
 
 # Table of Contents  
 1. [Numbers](#numbers)
@@ -208,6 +208,14 @@ approx. 1.4142135619
 The return code is 0 on success, or 1 if an error occurs during evaluation.
 
 ## Changelog
+
+### v0.1.10 (2020-11-23)
+
+* Allow leading zeroes for decimal numbers
+* Allow upper-case "E" for exponential numbers (e.g. `1E3` is `1000`)
+* Add `in` as an alias for `to` (so you can now write `3.14 in binary`)
+* Add `log()` function as shorthand for `log10()`
+* Fix `kWh` unit definition
 
 ### v0.1.9 (2020-11-06)
 

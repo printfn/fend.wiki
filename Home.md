@@ -66,6 +66,8 @@ You can also use `e` to for exponential notation, like so:
 300000000
 > 1.5e-6
 0.0000015
+> 1E3
+1000
 ```
 
 `i` can be used for complex numbers:
@@ -116,7 +118,7 @@ These are all the supported operators:
 | `^`, `**` | | right |
 | `*`, `/`, `per`, function application (e.g. `sin 2`) | | left |
 | mixed fractions (e.g. `1 2/3`), implicit sums (e.g. `5 feet 10 inches`) | | N/A |
-| `+`, `-`, `to`, `as`, `->` | | left |
+| `+`, `-`, `to`, `as`, `->`, `in` | | left |
 | `\ .`, `:`, `=>` | lowest | left |
 
 
@@ -142,7 +144,7 @@ fend has a number of predefined functions:
 * Roots: `sqrt`, `cbrt` for square roots and cube roots
 * Standard trigonometric functions: `sin`, `cos`, `tan`, `asin`, `acos`, `atan`, `sinh`, `cosh`, `tanh`, `asinh`, `acosh`, `atanh`
 * Absolute value: `abs`
-* Logarithms: `ln`, `log10`, `log2`
+* Logarithms: `ln`, `log` (or `log10`), `log2`
 * Exponential function (i.e. `e^x`): `exp`
 
 Here are some examples of these functions:

@@ -16,7 +16,7 @@ $ fend
 >
 ```
 
-The current latest version of fend is `0.1.10`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
+The current latest version of fend is `0.1.11`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
 
 # Table of Contents  
 1. [Numbers](#numbers)
@@ -210,6 +210,10 @@ approx. 1.4142135619
 The return code is 0 on success, or 1 if an error occurs during evaluation.
 
 ## Changelog
+
+### v0.1.11 (2020-11-27)
+
+* Improve debug representation (using e.g. `!debug 1`)
 
 ### v0.1.10 (2020-11-23)
 

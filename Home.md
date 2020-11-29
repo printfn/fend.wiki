@@ -1,13 +1,40 @@
 # Welcome to the fend Manual!
 
-If you haven't already, install `fend` by running `cargo install fend` in your terminal. Alternatively you can download the latest stable binaries [here](https://github.com/printfn/fend-rs/releases/latest).
+fend is an arbitrary-precision unit-aware calculator. If you haven't already, head to [fend.printfn.nz](https://fend.printfn.nz) to use the online version, or click [here](#installation) to install fend on your computer.
 
-The following packages are also available:
+The current latest version of fend is `0.1.11`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
+
+# Table of Contents
+1. [Installation](#installation)
+2. [Numbers](#numbers)
+3. [Arithmetic](#arithmetic)
+4. [Units](#units)
+5. [Functions and constants](#functions-and-constants)
+6. [Scripting](#scripting)
+7. [Changelog](#changelog)
+
+## Installation
+
+You can use fend without installing by visiting [fend.printfn.nz](https://fend.printfn.nz).
+
+If you want to install the fend command-line application, you have the following options:
+
+### Packages
+
+The following packages are available:
 
 * [AUR](https://aur.archlinux.org/packages/fend/)
 * [nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/tools/misc/fend/default.nix)
 
-Then launch an interactive REPL by typing `fend`:
+### Pre-built binaries
+
+You can download the latest stable binaries for Windows, macOS and Linux [here](https://github.com/printfn/fend/releases/latest).
+
+### Install via crates.io
+
+If you have a recent installation of Rust, you can install `fend` by running `cargo install fend` in your terminal. If you already have an older version of fend installed, `cargo install fend` will automatically update to the latest version.
+
+Once you have installed fend, you can launch an interactive REPL by typing `fend` in your terminal:
 
 ```
 $ fend
@@ -15,16 +42,6 @@ $ fend
 2
 >
 ```
-
-The current latest version of fend is `0.1.11`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
-
-# Table of Contents  
-1. [Numbers](#numbers)
-2. [Arithmetic](#arithmetic)
-3. [Units](#units)
-4. [Functions and constants](#functions-and-constants)
-5. [Scripting](#scripting)
-6. [Changelog](#changelog)
 
 ## Numbers
 

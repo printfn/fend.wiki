@@ -51,11 +51,13 @@ To write numbers in binary, octal or hexadecimal, add a `0b`, `0o` or `0x` prefi
 You can write in any other base (between 2 and 36 inclusive) by writing `<base>#<number>`. Here is an example of [senary (base 6)](https://en.wikipedia.org/wiki/Senary):
 
 ```
-> 6#100 to decimal
+> 6#100 in decimal
 36
 > 36 to base 6
 100
 ```
+
+There is no difference between `to`, `as` or `in` to convert between bases, formats or units.
 
 You can also use `e` to for exponential notation, like so:
 

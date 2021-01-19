@@ -6,9 +6,13 @@ The current latest version of fend is `0.1.13`. You can check your version at an
 
 # Table of Contents
 1. [Installation](#installation)
+    1. [Packages](#packages)
+    2. [Pre-built binaries](#pre-built-binaries)
+    3. [Install via crates.io](#install-via-cratesio)
 2. [Numbers](#numbers)
 3. [Arithmetic](#arithmetic)
 4. [Units](#units)
+    1. [Temperature](#temperature)
 5. [Functions and constants](#functions-and-constants)
 6. [Scripting](#scripting)
 7. [Changelog](#changelog)

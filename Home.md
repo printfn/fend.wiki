@@ -9,7 +9,6 @@ The current latest version of fend is `0.1.13`. You can check your version at an
 2. [Numbers](#numbers)
 3. [Arithmetic](#arithmetic)
 4. [Units](#units)
-4.1. [Temperature](#temperature)
 5. [Functions and constants](#functions-and-constants)
 6. [Scripting](#scripting)
 7. [Changelog](#changelog)

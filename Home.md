@@ -105,8 +105,8 @@ You can specify recurring digits by writing them in parentheses, like so:
 approx. 0.3333333333
 > 0.(3) to fraction
 1/3
-> 0.0(15) to 10 sf
-approx. 0.01515151515
+> 0.0(15)
+approx. 0.0151515151
 > 0.0(15) to fraction
 1/66
 ```
@@ -133,6 +133,7 @@ These are all the supported operators:
 | Operators | Precedence | Associativity |
 | --- | --- | --- |
 | Literals, Identifiers, Parentheses | highest | N/A |
+| `of` | | right |
 | `!` | | left |
 | `^`, `**` | | right |
 | `*`, `/`, `per`, function application (e.g. `sin 2`) | | left |
@@ -154,6 +155,39 @@ fend supports many units, such as `kg`, `lb`, `N`, `lightyear`, etc. You can int
 1073741824 bytes
 > 1m -> kg
 Error: Units are incompatible
+```
+
+### Temperature
+
+Temperature units are handled differently to other units, because celsius (°C) and fahrenheit (°F) don't start at zero. Namely, absolute zero corresponds to -273.15 °C and -459.67 °F. This means that conversions between °C, °F and kelvin (K) need to differentiate between converting *absolute* temperatures and *differences* of temperatures.
+
+If you use the `to` keyword (or equivalently `->`) to convert a plain temperature explicitly, fend will perform an *absolute* conversion. Here are some examples:
+
+```
+> 0 °C to °F
+32 °F
+> 100 °C to °F
+212 °F
+> 0 kelvin to °F
+-459.67 °F
+```
+
+If, on the other hand, you add or subtract values with different temperature scales, fend performs relative conversions, like so:
+
+```
+> 0 °C + 1 kelvin
+1 °C
+> 0 kelvin + 9°F
+5 kelvin
+```
+
+Additionally, conversions between more complex units (such as joules per degree celsius, i.e. `J / °C`) will always be relative:
+
+```
+> 100 J/K to J/°C
+100 J / °C
+> 100 J/K to J/°F
+approx. 55.5555555555 J / °F
 ```
 
 ## Functions and constants

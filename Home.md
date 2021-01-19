@@ -1,6 +1,6 @@
 # Welcome to the fend Manual!
 
-fend is an arbitrary-precision unit-aware calculator. If you haven't already, head to [fend.printfn.nz](https://fend.printfn.nz) to use the online version, or click [here](#installation) to install fend on your computer.
+fend is an arbitrary-precision unit-aware calculator. If you haven't already, head to [fend.printfn.nz](https://fend.printfn.nz) to use the online version, or click [here](#installation) to learn how to install fend on your computer.
 
 The current latest version of fend is `0.1.13`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
 

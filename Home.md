@@ -2,7 +2,7 @@
 
 fend is an arbitrary-precision unit-aware calculator. If you haven't already, head to [fend.printfn.nz](https://fend.printfn.nz) to use the online version, or click [here](#installation) to install fend on your computer.
 
-The current latest version of fend is `0.1.11`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
+The current latest version of fend is `0.1.13`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
 
 # Table of Contents
 1. [Installation](#installation)
@@ -229,6 +229,20 @@ approx. 1.4142135619
 The return code is 0 on success, or 1 if an error occurs during evaluation.
 
 ## Changelog
+
+### v0.1.13 (2021-01-20)
+
+* Add °C and °F (including temperature conversions)
+* Automatically simplify units in some calculations (e.g. `100 km/hr * 36 seconds` becomes `1 km`)
+* Add initial support for objects (try e.g. `mass of earth`)
+* Add `square` and `cubic` functions
+* Add hectares and acres
+
+### v0.1.12 (2020-11-27)
+
+This build was only released on NPM.
+
+* Fix NPM package
 
 ### v0.1.11 (2020-11-27)
 

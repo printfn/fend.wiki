@@ -2,7 +2,7 @@
 
 fend is an arbitrary-precision unit-aware calculator. If you haven't already, head to [fend.printfn.nz](https://fend.printfn.nz) to use the online version, or click [here](#installation) to learn how to install fend on your computer.
 
-The current latest version of fend is `0.1.13`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
+The current latest version of fend is `0.1.14`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
 
 # Table of Contents
 1. [Installation](#installation)
@@ -14,8 +14,9 @@ The current latest version of fend is `0.1.13`. You can check your version at an
 4. [Units](#units)
     1. [Temperature](#temperature)
 5. [Functions and constants](#functions-and-constants)
-6. [Scripting](#scripting)
-7. [Changelog](#changelog)
+6. [Strings](#strings)
+7. [Scripting](#scripting)
+8. [Changelog](#changelog)
 
 ## Installation
 
@@ -253,6 +254,28 @@ fend supports a few different output formats. It tries to choose an appropriate 
 * `<n> sf`: Numbers are shown with the given number of significant figures. For example `pi to 3 sf` becomes `approx. 3.14`.
 * `<n> dp`: This format shows the number as a decimal, with up to the given number of digits after the decimal point. Recurring digits will also be shown normally. For example, `1/3 to 5 dp` becomes `0.33333`.
 
+## Strings
+
+fend supports string literals, which can be enclosed in either single or double quotes. Strings are always encoded in UTF-8. Either type supports all the same escape sequences, which are as follows:
+
+```
+\\    backslash (\)
+\"    double quote (")
+\'    single quote (')
+\a    bell (0x07)
+\b    backspace (0x08)
+\e    escape (0x1b)
+\f    form feed (0x0c)
+\n    line feed (0x0a)
+\r    carriage return (0x0d)
+\t    (horizontal) tab (0x09)
+\v    vertical tab (0x0b)
+\x    ASCII escape sequence, e.g. \x7e for '~'
+\u    Unicode escape sequence, e.g. \u{3c0} for 'π'
+\^    ASCII control character escape sequence, e.g. \^H for backspace (0x08)
+\z    This causes fend to ignore any following whitespace characters
+```
+
 ## Scripting
 
 You can use `fend` programmatically using pipes or command-line arguments:
@@ -267,6 +290,13 @@ approx. 1.4142135619
 The return code is 0 on success, or 1 if an error occurs during evaluation.
 
 ## Changelog
+
+### v0.1.14 (2021-02-14)
+
+* Add support for strings and string literals. They can be in single or double quotes, and support a variety of escape sequences.
+* Support conversions of numbers to strings
+* Use `b` as shorthand for bits (including e.g. `Gb/s`)
+* Remove the `0d` number prefix
 
 ### v0.1.13 (2021-01-20)
 

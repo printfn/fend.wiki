@@ -276,6 +276,17 @@ fend supports string literals, which can be enclosed in either single or double 
 \z    This causes fend to ignore any following whitespace characters
 ```
 
+Here are some examples of using strings:
+
+```
+> "This is pi: \u{3c0}"
+This is pi: π
+> 'pi = ' + (pi to string)
+pi = approx. 3.1415926535
+> 'A' to codepoint
+0x41
+```
+
 ## Scripting
 
 You can use `fend` programmatically using pipes or command-line arguments:

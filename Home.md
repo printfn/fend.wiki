@@ -25,27 +25,43 @@ You can use fend without installing by visiting [https://printfn.github.io/fend-
 
 If you want to install the fend command-line application, you have the following options:
 
-### Packages
+### Arch Linux
 
-The following packages are available:
+fend is available on the [AUR](https://aur.archlinux.org/packages/fend/):
 
-* [AUR](https://aur.archlinux.org/packages/fend/)
-* [nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/tools/misc/fend/default.nix)
+```bash
+yay -Sy aur/fend
+```
+
+### nix package manager
+
+fend is available in [nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/tools/misc/fend/default.nix):
+
+```bash
+nix-env -iA nixpkgs.fend
+```
 
 ### Pre-built binaries
 
-You can download the latest stable binaries for Windows, macOS and Linux [here](https://github.com/printfn/fend/releases/latest).
+You can download the latest stable binaries for 64-bit Windows, macOS and Linux [here](https://github.com/printfn/fend/releases/latest).
 
 ### Install via crates.io
 
-If you have a recent installation of Rust, you can install `fend` by running `cargo install fend` in your terminal. If you already have an older version of fend installed, `cargo install fend` will automatically update to the latest version.
+If you have an up-to-date installation of Rust, you can install `fend` like so:
+
+```bash
+rustup update
+cargo install fend
+```
+
+If you already have an older version of fend installed, this will automatically update to the latest version.
 
 Once you have installed fend, you can launch an interactive REPL by typing `fend` in your terminal:
 
 ```
 $ fend
-> 1 + 1
-2
+> 1 ft to cm
+30.48 cm
 >
 ```
 

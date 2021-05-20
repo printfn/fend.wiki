@@ -2,7 +2,7 @@
 
 fend is an arbitrary-precision unit-aware calculator. If you haven't already, head to [fend.printfn.nz](https://fend.printfn.nz) to use the online version, or click [here](#installation) to learn how to install fend on your computer.
 
-The current latest version of fend is `0.1.14`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
+The current latest version of fend is `0.1.15`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
 
 # Table of Contents
 1. [Installation](#installation)
@@ -301,6 +301,29 @@ approx. 1.4142135619
 The return code is 0 on success, or 1 if an error occurs during evaluation.
 
 ## Changelog
+
+### v0.1.15 (2021-05-20)
+
+* Experimental date support:
+  * You can create a date object like so:
+    ```
+    > "2021-05-20" to date
+    Thursday, 20 May 2021
+    ```
+  * No other date-related functionality has been implemented yet, including no times/timezones, durations, date arithmetic or different date formats.
+* fend now parses single and double quotes as feet and inches (instead of as string literals) in more situations, so you can once again write:
+    ```
+    > 1.2192 m to '
+    4'
+    ```
+* The CLI program can now read options from a config file. Type `help` to find out where it is stored. The `config.toml` file can contain the following options:
+    ```toml
+    prompt = '> '
+    color = false
+    ```
+* Terminal color support: this is disabled by default, so you'll need to create a config file containing `color = true` first.
+* Added a `conjugate` function, that computes the complex conjugate of a number: e.g. `conjugate(i)` is `-i`.
+* Improve consistency around error messages
 
 ### v0.1.14 (2021-02-14)
 

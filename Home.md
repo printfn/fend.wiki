@@ -15,8 +15,9 @@ The current latest version of fend is `0.1.15`. You can check your version at an
     1. [Temperature](#temperature)
 5. [Functions and constants](#functions-and-constants)
 6. [Strings](#strings)
-7. [Scripting](#scripting)
-8. [Changelog](#changelog)
+7. [Configuration](#configuration)
+8. [Scripting](#scripting)
+9. [Changelog](#changelog)
 
 ## Installation
 
@@ -285,6 +286,22 @@ This is pi: π
 pi = approx. 3.1415926535
 > 'A' to codepoint
 0x41
+```
+
+## Configuration
+
+The CLI version of fend supports a configuration file.
+
+The location of this file differs based on your operating system:
+* Linux: `$XDG_CONFIG_HOME/fend` or `$HOME/.config/fend`
+* macOS: `$HOME/Library/Application Support/fend`
+* Windows: `{FOLDERID_RoamingAppData}\fend\config`
+
+These are the options currently available, along with their default values:
+
+```toml
+prompt = '> '
+color = false
 ```
 
 ## Scripting

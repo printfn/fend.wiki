@@ -323,6 +323,7 @@ The return code is 0 on success, or 1 if an error occurs during evaluation.
 
 ### v0.1.15 (2021-05-20)
 
+* Case-insensitive units: you can now write `5 Meters`
 * Experimental date support:
   * You can create a date object like so:
     ```
@@ -341,7 +342,7 @@ The return code is 0 on success, or 1 if an error occurs during evaluation.
     color = false
     ```
 * Terminal color support: this is disabled by default, so you'll need to create a config file containing `color = true` first.
-* Added a `conjugate` function, that computes the complex conjugate of a number: e.g. `conjugate(i)` is `-i`.
+* Added a `conjugate` function that computes the complex conjugate of a number: e.g. `conjugate(i)` is `-i`.
 * Improve consistency around error messages
 
 ### v0.1.14 (2021-02-14)

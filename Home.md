@@ -297,6 +297,8 @@ The location of this file differs based on your operating system:
 * macOS: `$HOME/Library/Application Support/fend`
 * Windows: `{FOLDERID_RoamingAppData}\fend\config`
 
+You can always confirm the path that fend uses by typing `help`.
+
 These are the options currently available, along with their default values:
 
 ```toml

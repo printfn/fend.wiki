@@ -319,7 +319,16 @@ These are the options currently available, along with their default values:
 
 ```toml
 prompt = '> '
-color = false
+enable-colors = false
+
+[colors]
+number = {}
+string = { foreground = 'yellow', bold = true }
+identifier = { foreground = 'white' }
+keyword = { foreground = 'red', bold = true }
+built-in-function = { foreground = 'red', bold = true }
+date = {}
+other = {}
 ```
 
 ## Scripting

@@ -346,6 +346,16 @@ The return code is 0 on success, or 1 if an error occurs during evaluation.
 
 ## Changelog
 
+### v0.1.17 (2021-06-08)
+
+* Add `k`, `M`, `G` and `T` suffixes for numbers (e.g. `5k` is `5000`)
+* Add a modulo operator `mod` (e.g. `5 mod 2` is `1`)
+* Improve error messages for invalid unit conversions
+* Add the golden ratio constant phi ϕ (`phi` is `approx. 1.6180339886`)
+* Fix incorrect currency exchange rates
+* Add `true`, `false`, and a `not()` function
+* Add `sqm` and `sqft` units for square meters and square feet respectively
+
 ### v0.1.16 (2021-05-21)
 
 * Add support for Unicode operators, such as ✕ or ÷

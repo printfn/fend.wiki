@@ -21,6 +21,7 @@ The current latest version of fend is `0.1.28`. You can check your version at an
 1. [Strings](#strings)
 1. [Configuration](#configuration)
 1. [Scripting](#scripting)
+1. [Debug Representation](#debug-representation)
 1. [Changelog](#changelog)
 
 ## Installation
@@ -385,14 +386,37 @@ You can always confirm the path that fend uses by typing `help`.
 These are the options currently available, along with their default values:
 
 ```toml
+# Choose whether or not colours should be enabled
 enable-colors = false
+
+# Maximum number of calculations to store in fend's
+# history file
 max-history-size = 1000
+
+# The characters that are shown as the prompt when
+# using fend interactively
 prompt = '> '
 
-# change 'C' and 'F' to refer to coulomb and farad
+# Change 'C' and 'F' to refer to coulomb and farad
 # instead of degrees celsius and degrees fahrenheit
 coulomb-and-farad = false
 
+# What to do if this configuration file contains unknown
+# settings. These are the possible values:
+#  * 'warn': print a warning on startup if there are any
+#            unknown config settings (default)
+#  * 'ignore': ignore any unknown configuration settings
+unknown-settings = 'warn'
+
+# This section controls the colors that are used by
+# fend. Make sure the `enable-colors` setting is
+# turned on for this to work.
+#
+# Color options:
+#   foreground: the foreground colour to use
+#   bold:       whether or not to show text in bold font
+#   underline:  whether or not to underline text
+#
 [colors]
 number = {}
 string = { foreground = 'yellow', bold = true }
@@ -415,6 +439,16 @@ approx. 1.4142135619
 ```
 
 The return code is 0 on success, or 1 if an error occurs during evaluation.
+
+## Debug Representation
+
+You can see the debug representation of a value in fend by writing
+`!debug` at the start of your calculation. For example, you can type:
+
+```
+> !debug 1+1
+2 (unitless) (base 10, auto, simplifiable)
+```
 
 ## Changelog
 

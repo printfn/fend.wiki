@@ -469,7 +469,6 @@ You can see the debug representation of a value in fend by writing
 > !debug 1+1
 2 (unitless) (base 10, auto, simplifiable)
 ```
-
 ## Changelog
 
 ### v0.1.29 (2022-02-23)

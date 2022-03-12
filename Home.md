@@ -2,7 +2,7 @@
 
 fend is an arbitrary-precision unit-aware calculator. If you haven't already, head to [https://printfn.github.io/fend-website](https://printfn.github.io/fend-website) to use the online version, or click [here](#installation) to learn how to install fend on your computer.
 
-The current latest version of fend is `0.1.29`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
+The current latest version of fend is `1.0.0`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
 
 # Table of Contents
 1. [Installation](#installation)
@@ -472,7 +472,7 @@ You can see the debug representation of a value in fend by writing
 ```
 ## Changelog
 
-### Unreleased
+### v1.0.0 (2022-03-12)
 
 * Allow `kmh` and `km/h` for kilometers per hour
 * Change Planck's constant from `h` to `planck`
@@ -480,6 +480,8 @@ You can see the debug representation of a value in fend by writing
     lambda notations `\x.x`, `x:x` and `x => x`)
 * Add a ZSH helper script that makes `fend` more convenient on the
     command line
+* Despite the major version bump, this release contains no breaking
+    API changes
 
 ### v0.1.29 (2022-02-23)
 

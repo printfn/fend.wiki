@@ -2,7 +2,7 @@
 
 fend is an arbitrary-precision unit-aware calculator. If you haven't already, head to [https://printfn.github.io/fend-website](https://printfn.github.io/fend-website) to use the online version, or click [here](#installation) to learn how to install fend on your computer.
 
-The current latest version of fend is `1.0.0`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
+The current latest version of fend is `1.0.1`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
 
 # Table of Contents
 1. [Installation](#installation)
@@ -480,6 +480,14 @@ You can see the debug representation of a value in fend by writing
 2 (unitless) (base 10, auto, simplifiable)
 ```
 ## Changelog
+
+### v1.0.1 (2022-03-19)
+
+* Support omitting inches when writing e.g. `5'1`: fend will now automatically
+    interpret that as `5'1"`
+* Improve reliability when piping data into fend on the command line, e.g.
+    when running `echo "1+1" | fend`
+* Support compiling fend with Rust 1.56 (rather than requiring Rust 1.59)
 
 ### v1.0.0 (2022-03-12)
 

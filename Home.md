@@ -2,7 +2,7 @@
 
 fend is an arbitrary-precision unit-aware calculator. If you haven't already, head to [https://printfn.github.io/fend-website](https://printfn.github.io/fend-website) to use the online version, or click [here](#installation) to learn how to install fend on your computer.
 
-The current latest version of fend is `1.0.3`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
+The current latest version of fend is `1.0.4`. You can check your version at any time by typing `version`. If you are using the command-line interface, you can also run `fend -v`.
 
 # Table of Contents
 1. [Installation](#installation)
@@ -480,6 +480,11 @@ You can see the debug representation of a value in fend by writing
 2 (unitless) (base 10, auto, simplifiable)
 ```
 ## Changelog
+
+### v1.0.4 (2022-07-22)
+
+* Support `kn` for `knots`
+* Add an installer for Windows
 
 ### v1.0.3 (2022-06-07)
 
